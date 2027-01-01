@@ -166,11 +166,23 @@ dialog {
 
 }
 .content-background {
-  margin: 10px 0;
-  background: ivory;
-  padding: 1.5rem 3rem;
-  border-radius: 8px;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    margin: 10px 0;
+    background: ivory;
+    padding: 1.5rem 3rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+
+    details {
+        border: 1px solid #d0d7de;
+        border-radius: 6px;
+        padding: 0.75rem 1rem;
+    }
+
+    summary {
+        font-style: bold italic;
+    }
+
+
 
     img {
         max-width: 90%;
