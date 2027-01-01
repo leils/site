@@ -1,7 +1,7 @@
 ---
 title: What I Can Remember
 date: "2022-12-17"
-description: On photographs and memory
+description: video projection of context and memories over personal photographs
 tags: ['medium-of-memory', 'showcase', 'itp', 'art', 'fabrication']
 thumbnail: ./culturehub-2025.jpg
 tech: ['laser-cutter', 'procreate', 'cnc']

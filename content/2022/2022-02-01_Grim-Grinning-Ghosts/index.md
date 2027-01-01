@@ -1,7 +1,7 @@
 ---
 title: Grim Grinning Ghosts
 date: "2022-02-01"
-description: A spooky serenade
+description: a spooky serenade - an interactive gostly pepper's ghost
 tags: ["itp", "physical computing", "showcase", "fabrication", "interactive"]
 thumbnail: ./ggg-hero.png
 ---

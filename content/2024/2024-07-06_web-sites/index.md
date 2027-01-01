@@ -2,7 +2,7 @@
 title: web~sites
 date: "2024-07-06"
 description: web experiments and browser lab
-tags: ['experiment']
+tags: ['showcase']
 thumbnail: ./stickeys.png
 tech: ['code','html','js']
 ---

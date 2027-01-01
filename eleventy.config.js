@@ -14,6 +14,25 @@ module.exports = async function (eleventyConfig) {
     eleventyConfig.addPlugin(embedEverything);
     eleventyConfig.addPassthroughCopy("CNAME");
 
+    eleventyConfig.addCollection("indexProject", function (collectionsApi) {
+        const experiments = collectionsApi.getFilteredByTag("experiment");
+        const projects = collectionsApi.getFilteredByTag("project");
+
+        // Deduplicate and sort by date
+        return [...new Set([...experiments, ...projects])].sort((a, b) => a.date - b.date);
+    });
+
+
+// export default function (eleventyConfig) {
+//   eleventyConfig.addCollection("eitherTag", function (collectionsApi) {
+//     const tagOne = collectionsApi.getFilteredByTag("tagOne");
+//     const tagTwo = collectionsApi.getFilteredByTag("tagTwo");
+    
+//     // Deduplicate and sort by date
+//     return [...new Set([...tagOne, ...tagTwo])].sort((a, b) => a.date - b.date);
+//   });
+// }
+
     // eleventyConfig.addFilter("justYear", (dateString) => {
     //     dateObj = new Date(dateString);
     //     return DateTime.fromJSDate(dateObj, { zone: 'utc' }).toFormat('yyyy');

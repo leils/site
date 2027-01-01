@@ -1,8 +1,8 @@
 ---
 title: Light as Medium
 date: "2021-11-20"
-description: Exploring light with movement
-tags: ["itp", 'physical computing', 'showcase', 'interactive']
+description: exploring light with movement
+tags: ["itp", 'physical computing', 'project', 'interactive']
 thumbnail: ./two-hands-clasped.jpg
 ---
 Created in collaboration with [Nunnapat ‘Spencer’ Ratanavanh](https://ratanav.com) and Bruce Mk Arthur.

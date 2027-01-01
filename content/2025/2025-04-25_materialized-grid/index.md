@@ -1,7 +1,7 @@
 ---
 title: materialized grid
 date: "2025-04-25"
-description: 
+description: code generated grids off the screen
 tags: ["experiment"]
 thumbnail: ./all-grids.jpeg
 tech: ["paper", "fiber-art", "code"]

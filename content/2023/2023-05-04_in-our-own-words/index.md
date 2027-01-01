@@ -1,7 +1,7 @@
 ---
 title: In Our Own Words
 date: "2023-05-04"
-description: An altar for our small stories.
+description: a semi-digital altar to prompt and connect us over our small, personal stories
 tags: ['itp', 'itp-thesis', 'showcase']
 thumbnail: ./hero_01.jpg
 tech: ['raspberryPi','python']

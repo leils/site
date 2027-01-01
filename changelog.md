@@ -12,3 +12,4 @@ title: changelog
 - Aug 14, 2025: Added instagram feed via curator onto about page. Updated some "seen at", added shrine fabrication project, moved yearly braindumps out of blog.
 - Dec 12, 2025: Added alignment page, archive of the "thinking about" as a tidbit, table styling. added a number of links to faculty on the itp table. 
 - Sept 6, 2026: Inspired by a blog about making your own corner of the internet, cleaning up CSS & wrote a theme park guide for a friend. Minor tweaks, preparing for subdomained everyday site. 
+- Dec 31, 2026: Linked the sub-domained [everyday site](http://everyday.leiac.me), updated about me, other bits, etc. Added descriptions to index page cards, updated cv lines to reflect more accurately.

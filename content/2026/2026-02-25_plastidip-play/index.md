@@ -1,7 +1,7 @@
 ---
 title: plastidip play
 date: "2026-02-25"
-description: 
+description: dipping things that shouldn't be dipped
 tags: ['experiment']
 thumbnail: ./hanging.jpg
 tech: []

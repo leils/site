@@ -1,7 +1,7 @@
 ---
 title: The Weave
 date: "2022-04-04"
-description: Embroidery as embodying
+description: embroidery as interpretive data collection & visualization
 tags: ["itp", 'media making as healing practice', 'showcase']
 thumbnail: ./closeup-hero.jpg
 tech: ['fiber arts']

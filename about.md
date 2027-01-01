@@ -8,7 +8,7 @@ Leia S. Chang (they/them) is an artist, (poet?), organizer, and creative technol
 Leia is currently a New Media Exhibit Developer at the Exploratorium in San Francisco. Their work has been shown at the likes of La Mama’s CultureHub, theBlanc Art Space, TIAT sf, the Gray Area SF, and Resistor NYC. They organize creative communities and facilitate workshops on making-as-art. Leia holds an MPS from NYU ITP, and a BS in Computer Science from Cal Poly SLO.
 
 ---
-*Currently thinking about ... what it means to be a creative, what it means to be a creative technologist, the resource of attention and energy, camping, commuter cycling, dynamic websites.*
+*Currently thinking about ... data penance, what it means to make something, capability vs capacity vs choice, how to ride your bike in the rain, maybe revamping this website.*
 
 *Once, a long time ago, a professor looked at a todo list I'd made for the day, and called it the best poem he'd read all week.* 
 
@@ -29,7 +29,8 @@ Leia is currently a New Media Exhibit Developer at the Exploratorium in San Fran
 - [Sell Out Art Show](https://www.syzygysf.com/event-details/sell-out-art-show) | SYZYGY SF - 2022 
 
 #### Teaching/Facilitating
-- *Organizer* [FidgetCamp](https://fidgetcamp.com) | San Francisco - 2024-2026 
+- *Organizer* [FidgetCamp](https://fidgetcamp.com) | San Francisco - 2024-current
+- *Workshop* [Alternate Framing](https://www.instagram.com/p/Dek8gFDG0We/?img_index=1) | LWHS - 2026
 - *Instructor* Gray Area Creative Code Immersive | SF - 2026
 - *Workshop* Designing Art for Installation | Flora x tiat Incubator - 2026
 - *Board* [TIAT](https://www.tiat.place/) SF | SF - 2025-2026
@@ -45,10 +46,12 @@ Leia is currently a New Media Exhibit Developer at the Exploratorium in San Fran
 - *Presenter* at [Taper 16 launch](https://www.instagram.com/p/DZfwFJ6j6mA/) - SF 2026
 - [Artiact Case No. 14](https://www.instagram.com/p/DaG2OmPlmog/) - Jun 2026
 - *In conversation* with Vanessa Chang | Gray Area SF - 2026
+- *Speaker* at [tiat 12](https://www.youtube.com/watch?v=brfgTr0PJvg) | SF - 2025
 - *Panelist* at [LWHS EIB Head, Heart, Hands](https://www.eventbrite.com/e/lwhs-head-heart-hands-eib-conference-series-tickets-1968274802920) series | SF - 2025
 - *Critic* IMA Capstone (Blair Simmons) | NYU IMA - 2025
 - *Critic* ITP Thesis | NYU TIP - 2025
-- *Speaker* at [tiat 5 & 6](https://ashherr.github.io/tiat/) | SF - 2023
+- *Speaker* at [tiat 6](https://www.tiat.place/) | SF - 2023
+- *Speaker* at [tiat 5](https://www.tiat.place/) | SF - 2023
 - *Speaker* for Geopositioning Genealogy (Tanika I. Williams) | NYU IMA - 2023
 - *Critic* Largescale Kinetic Sculptures (Phil Caridi) | NYU IMA - 2023 
 
@@ -64,7 +67,7 @@ Leia is currently a New Media Exhibit Developer at the Exploratorium in San Fran
 - [ITP Instagram](https://www.instagram.com/p/CoyVPdUAt1P/) project spotlight - 2023 
 - Adjacent [Issue 10: endoscope](https://adjacent-ecoscope.itp.io/Noting-the-Details) - 2023 
 
--*last updated June 2026*-
+-*last updated Dec 2026*-
 
 ---
 

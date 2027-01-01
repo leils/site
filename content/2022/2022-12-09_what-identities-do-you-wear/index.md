@@ -1,7 +1,7 @@
 ---
 title: what identities do you choose to wear
 date: "2022-12-09"
-description: explorations in objecthood
+description: explorations in objecthood - material-embedded resin rings
 tags: ['itp', 'medium-of-memory', 'showcase', 'fabrication']
 thumbnail: ./hero.jpg
 tech: ['resin']

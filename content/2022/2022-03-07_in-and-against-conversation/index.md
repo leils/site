@@ -1,7 +1,7 @@
 ---
 title: In & Against Conversation
 date: "2022-03-07"
-description: When you can't find the words
+description: participatory experience on limited vocabularies
 tags: ["itp", 'performing-reality', 'showcase', 'art']
 thumbnail: ./hero-fluency.jpg
 tech: ["TouchDesigner", 'React']
