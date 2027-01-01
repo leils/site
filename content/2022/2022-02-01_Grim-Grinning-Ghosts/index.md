@@ -20,9 +20,7 @@ Within the candle holder is housed a series of photo resistors used to detect ca
 
 ![A wooden candle holder with 6 fake candles sitting on it. The candle holder is a half-circle, where the face of the circle is the top of the holder. The candles are lit.](still-4.png)
 
----
-## Process Documentation 
-
+{% details "Process" %}
 Cardboard mockup to test form.
 ![two cardboard half-circle boxes, one laser cut and one hand-cut](./form_tests.jpg)
 
@@ -39,7 +37,7 @@ https://youtu.be/kEDEbDJSnUY
 
 ![minor improvements, including anchoring breadboard, combining power, and providing stability for plug](improvements.jpg)
 
-
+{% enddetails %}
 
 
 <sub>The ghosts are a 4k fan-generated video, created for Halloween projections. You can find the [video here on Youtube](https://youtu.be/HECrCf73Jv8).</sub>

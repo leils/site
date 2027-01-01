@@ -1,9 +1,13 @@
 const { eleventyImageTransformPlugin } = require("@11ty/eleventy-img");
 const embedEverything = require("eleventy-plugin-embed-everything");
 const process = require('node:process');
+const markdownIt = require("markdown-it");
+
+
 
 
 module.exports = async function (eleventyConfig) {
+  const md = markdownIt({ html: true });
     const { EleventyRenderPlugin } = await import("@11ty/eleventy");
     eleventyConfig.addPlugin(EleventyRenderPlugin);
 
@@ -20,6 +24,18 @@ module.exports = async function (eleventyConfig) {
 
         // Deduplicate and sort by date
         return [...new Set([...experiments, ...projects])].sort((a, b) => a.date - b.date);
+    });
+
+  eleventyConfig.addPairedShortcode("details", function(content, summaryText) {
+    const renderedSummary = md.renderInline(summaryText);
+    const renderedBody = md.render(content);
+    
+    return `<details>
+        <summary>${renderedSummary}</summary>
+        <div class="details-content">
+            ${renderedBody}
+        </div>
+        </details>`;
     });
 
 

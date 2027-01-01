@@ -37,8 +37,7 @@ This project originated in a class with Simone Salvo entitled *Medium of Memory*
 
 This project was shown at the [ITP/IMA Winter Show 2022](https://itp.nyu.edu/shows/winter2022/projects/) and my solo show, [Words to Remember By](https://leiac.me/content/2024/2024-01-01_Words-to-Remember-By/).
 
----
-## Process 
+{% details "process" %}
 Handwriting test, projecting white-on-black handwriting onto translucent acrylic. 
 ![white letters on a piece of translucent acrylic](./handwriting.jpg)
 
@@ -48,6 +47,7 @@ Sketch of the piece.
 Board cut on Shaper Origin. 
 ![a rounded rectangle cut out of plywood](./cut.jpg)
 
+{% enddetails %}
 
 ---
 [ITP Interview Video](https://vimeo.com/813251002)

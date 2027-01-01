@@ -18,9 +18,8 @@ This sculpture is set up to be unassuming, surrounded by other greenery. While a
 
 The leaves on this sculpture are all laser-cut craft plywood, cut with kerf allowing for flexible movement with spring-like tension.
 
----
-## process
 
+{% details "Process" %}
 p l a n t was originally created as a part of a themed entertainment exploration. The idea was to illustrate intelligent plant life; Plants that would recognize and follow you as you walked (or rode) past them.
 In the proposed dark ride, these would be fabricated at various scales and be scattered through the scenes, adding to the illusion of an alien-like and hyper-intelligent environment.
 
@@ -100,3 +99,5 @@ Control of the Arduino was done through OSC messages over WiFi, which I’ve use
 - I did not take into account the cables running to the Arduino for power when designing the housing, and a right-angle power cable had to be found in order for everything to fit.
 
 Thanks to Scott Fitzgerald for all the help with Max.
+
+{% enddetails %}

@@ -35,8 +35,9 @@ https://youtu.be/uRzqG3wk5_4
 ![Overhead view of the altar. Person is sitting at it, typing on a keyboard. Strings of paper hang around it.](./overhead.jpg)
 ![Altar at Gray Area 2023](./IMG_3730.jpg)
 
-## Technical Overview
-
+{% details "Technical details" %}
 The altar presents you not only with a question, but two responses to that question left by other people. These are all surfaced on three thermal printers mounted to the head of the altar. In this way the altar is not only the input but also the tool that creates the archive. It juxtaposes your words with everyone else’s, asking you to consider them together. The stories are printed on thermal paper each time a story is added to the archive. The length of the paper is a reflection of the number of people that have visited the altar, and as the scrolls grow they pool around the base of the altar. Eventually, I cut and hang in the “forest” by hand. The altar lives mostly on a Raspberry Pi 3+, hidden behind the tabletop screen. 
 
 The altar’s program is written entirely in Python, created to always be on and and ready to be awakened as long as the altar is powered. This Raspberry Pi is connected to the three thermal printers via usb-to-serial convertors, with all the wiring routed in hidden channels under and behind the altar. The altar housing itself is made out of CNC-milled plywood and laser-cut and bent acrylic, all designed in Fusion360. In the case of future exhibitions, the it is designed to be disassembled and easily transportable.
+
+{% enddetails %}
