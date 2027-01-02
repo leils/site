@@ -14,7 +14,14 @@ module.exports = async function (eleventyConfig) {
     const { EleventyHtmlBasePlugin } = await import("@11ty/eleventy");
     eleventyConfig.addPlugin(EleventyHtmlBasePlugin);
 
-    eleventyConfig.addPlugin(eleventyImageTransformPlugin);
+    eleventyConfig.addPlugin(eleventyImageTransformPlugin, {
+        formats: ["webp", "gif", "auto"],
+        sharpOptions: {
+        animated: true,
+        },
+    });
+
+
     eleventyConfig.addPlugin(embedEverything);
     eleventyConfig.addPassthroughCopy("CNAME");
 
