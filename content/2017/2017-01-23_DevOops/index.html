@@ -25,7 +25,7 @@
   </div>
     <p>In a moment of command-blindness today, I managed to delete my entire repo of developing projects. No harm, of course — they were all git repos, and backed up on the internet. Simple matter of going to BitBucket and re-cloning, right? So, first things first — grab my last project, re-clone it, get back to working in no time.</p>
 <p>Except when I tried to re-compile, it failed. At 5%. Looking like this.</p>
-<p><picture><source type="image/webp" srcset="/content/2017/2017-01-23_DevOops/IErWjav2SW-934.webp 934w"><img src="/content/2017/2017-01-23_DevOops/IErWjav2SW-934.jpeg" alt="OpenGL Missing" width="934" height="176"></picture>
+<p><picture><source type="image/webp" srcset="/content/2017/2017-01-23_DevOops/g6Jakc-LNU-934.webp 934w"><source type="image/gif" srcset="/content/2017/2017-01-23_DevOops/g6Jakc-LNU-934.gif 934w"><img src="/content/2017/2017-01-23_DevOops/g6Jakc-LNU-934.png" alt="OpenGL Missing" width="934" height="176"></picture>
 How the hell was I not finding ‘OpenGL/gl.h’?</p>
 <p>I still don’t know quite what I did, but it only took 20 minutes for me to go from rendering collision-detecting dogs to not being able to compile squat.</p>
 <p>Two hours, a half dozen fix attempts, and many StackOverflow tabs later, I get to this:  <a href="http://stackoverflow.com/questions/18647976/missing-opengl-headers-on-mac">Missing OpenGL Headers on Mac</a> , which linked to yet another StackOverflow question … It turns out that even if you have Xcode installed, Command Line Tools doesn’t come with it anymore. Which means the headers I was looking for didn’t even exist at this point. Bully.</p>

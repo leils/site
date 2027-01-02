@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<link rel="stylesheet" href="/bundle.css">
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Phone Elevator</title>
+	</head>
+	<body>
+        <div class="siteheader">
+            <div class="heroline secrethint" id="heroline">~ lsc ~ this site is pre-fermenting* ~</div>
+        </div>
+
+		<div class="navigation">
+			<a href="/">the work</a>
+			<a href="/about">about</a>
+			<a href="/everything-else">everything else</a>
+			
+		</div>
+		  <div class="content-background">
+  <div class="blogHeader">
+    <h1>Phone Elevator</h1>
+    <hr>
+    
+      <picture><source type="image/webp" srcset="/content/2026/2026-08-02_Phone-Elevator/9pIOCfcodt-2348.webp 2348w"><source type="image/gif" srcset="/content/2026/2026-08-02_Phone-Elevator/9pIOCfcodt-2348.gif 2348w"><img alt="./hero.jpeg" src="/content/2026/2026-08-02_Phone-Elevator/9pIOCfcodt-2348.jpeg" width="2348" height="1569"></picture>
+    
+  </div>
+    <p>The Phone Elevator is an elevator to take your phone (and selfies) to new heights. Plug your phone in, drop it into the cab, and your phone raises from the first floor to the second, taking pictures on the way up to and back from the summit. Created as part of FidgetCamp 2026 with collaborators <a href="https://joshjoshjosh.net/">Josh Zhong</a> and <a href="https://ryderdamen.com/">Ryder Damen</a>, this project served to provide selfies for all visitors to the single-day show. Below are gifs of the 9-photo sets taken on the Phone Elevator.</p>
+<p><picture><source type="image/webp" srcset="/content/2026/2026-08-02_Phone-Elevator/f1a3r5uIXr-3024.webp 3024w"><source type="image/gif" srcset="/content/2026/2026-08-02_Phone-Elevator/f1a3r5uIXr-3024.gif 3024w"><img src="/content/2026/2026-08-02_Phone-Elevator/f1a3r5uIXr-3024.jpeg" alt="Visitors using the Phone Elevator" width="3024" height="4032"></picture>
+<picture><source type="image/webp" srcset="/content/2026/2026-08-02_Phone-Elevator/NXzFfB5rCY-640.webp 640w"><img src="/content/2026/2026-08-02_Phone-Elevator/NXzFfB5rCY-640.gif" alt="Friends gif" width="640" height="854"></picture>
+<picture><source type="image/webp" srcset="/content/2026/2026-08-02_Phone-Elevator/sdVHr4iIFQ-640.webp 640w"><img src="/content/2026/2026-08-02_Phone-Elevator/sdVHr4iIFQ-640.gif" alt="Fidget gif" width="640" height="854"></picture>
+<picture><source type="image/webp" srcset="/content/2026/2026-08-02_Phone-Elevator/XXm57l-bIt-640.webp 640w"><img src="/content/2026/2026-08-02_Phone-Elevator/XXm57l-bIt-640.gif" alt="Fidget Camp final images" width="640" height="854"></picture></p>
+<details>
+        <summary>Technical details</summary>
+        <div class="details-content">
+            <p>The Phone Elevator is a timing belt linear actuator with custom 3d printed cab and wirelessly communicating microcontrollers. The cab's on-board microcontroller, powered by the phone itself, communicated via ESP-NOW to the motor controller below. After the elevator begins moving, the cab's controller then triggered the phone camera to take photos while moving up and down, taking a total of 9 photos.</p>
+<p>This whole idea was sparked by the realization that you could use a USB-C device to trigger the camera shutter on a mobile phone, by sending the same comms that the volume button on a pair of headphones does. The addition of the microcontroller being powered directly by your phone, rather than by a battery, also felt novel enough to explore.</p>
+<p>Challenges:</p>
+<ul>
+<li>We couldn't support lightning cable phones because of security protocols over the connection.</li>
+<li>The timing belt needed careful counterweighting to handle the weight of varying phones.</li>
+</ul>
+<p></p></div>
+</details><p></p>
+
+  </div>
+  <div class="blogFooter">
+    <p> Posted/updated 2026-08-02 </p>
+
+    
+      <div class="pageTags">
+        
+        Tagged: 
+        
+           <a href="/tags/content">content</a>
+          , <a href="/tags/project">project</a>
+      </div>
+    
+    
+  </div>
+
+		<hr>
+
+		<div class="footer">
+			<p>you can also find me on <a href="https://www.instagram.com/leia.make/">instagram</a> and <span id="findline" class="secrethint">offline elsewhere*</span>.</p>
+			<a href="/absolutely-everything">appendix</a>
+		</div>
+		<dialog id="herodialog">
+			<p>pre-fermenting: ingredients have been mixed, roughly stirred by hand, water and flour and the magic in the air, this will become something new and the change is rapid but we just have to wait to see when it'll be ready</p>
+			<form method="dialog">
+				<button id="heroCloseBtn">OK</button>
+			</form>
+		</dialog>
+
+		<dialog id="finddialog">
+			<p>* also found frequently in sunlight, on the pier, in the middle of it all, at a cafe table
+			</p><form method="dialog">
+				<button id="findCloseBtn">OK</button>
+			</form>
+		</dialog>
+
+		<script>
+			const heroline = document.getElementById("heroline");
+			const herodialog = document.getElementById("herodialog");
+			const herocloseBtn = document.getElementById("heroCloseBtn");
+
+			heroline.addEventListener("click", () => {
+				herodialog.showModal();
+			});
+
+			herocloseBtn.addEventListener("click", () => {
+				herodialog.close();
+			});
+
+			const findline = document.getElementById("findline");
+			const finddialog = document.getElementById("finddialog");
+			const findCloseBtn = document.getElementById("findCloseBtn");
+
+			findline.addEventListener("click", () => {
+				finddialog.showModal();
+			});
+
+			findCloseBtn.addEventListener("click", () => {
+				finddialog.close();
+			});
+		</script>
+
+	</body>
+</html>
+
+<!doctype html>
+<link rel="stylesheet" href="/bundle.css">
